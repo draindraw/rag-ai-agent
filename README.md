@@ -19,7 +19,6 @@ The system combines semantic search, vector embeddings, Large Language Models (L
 
 ## System Architecture
 
-![System Architecture](assets/architecture.webp)
 
 The application is divided into four major layers:
 

@@ -19,6 +19,7 @@ The system combines semantic search, vector embeddings, Large Language Models (L
 
 ## System Architecture
 
+![image alt](https://github.com/draindraw/rag-ai-agent/blob/6e5677d38ac3660bfbc7b45c39cee114b7d5f037/draindraw-rag-ai-agent-diagram.png)
 
 The application is divided into four major layers:
 
